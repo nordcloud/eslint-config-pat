@@ -296,10 +296,23 @@ It's possible to use common [Stylelint](https://stylelint.io/) config from this 
 
 ```sh
 cd your-project-folder
-npm install -D stylelint stylelint-config-recommended stylelint-config-styled-components @stylelint/postcss-css-in-js
+npm install -D stylelint@^16 stylelint-config-recommended@^14 postcss-styled-syntax@0.7.1
 ```
 
-In v12, Stylelint was upgraded from v13 to v14, which is a breaking change. If you are upgrading from v11 or earlier, remove the legacy processor setup.
+In v13, Stylelint was upgraded from v14 to v16, which is a breaking change. If you are upgrading from v12, update your dependencies:
+
+```sh
+npm uninstall @stylelint/postcss-css-in-js stylelint-config-styled-components stylelint-config-prettier @types/stylelint
+```
+
+- `@stylelint/postcss-css-in-js` is replaced by [`postcss-styled-syntax`](https://github.com/hudochenkov/postcss-styled-syntax) (the shared config sets `customSyntax` for you).
+- `stylelint-config-styled-components` is no longer needed, its rules are now part of the shared config.
+- `stylelint-config-prettier` is no longer needed, Stylelint 15+ no longer ships formatting rules.
+- `@types/stylelint` is no longer needed, Stylelint 16 ships its own types.
+
+If you set `customSyntax` yourself, change it to `"postcss-styled-syntax"`.
+
+In v12, Stylelint was upgraded from v13 to v14. If you are upgrading from v11 or earlier, also remove the legacy processor setup.
 
 ```js
 // remove this from your stylelint config
