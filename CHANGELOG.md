@@ -1,5 +1,15 @@
 # Changelog
 
+## [13.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v12.0.0...v13.0.0) (2026-12-08)
+
+### ⚠ BREAKING CHANGES
+
+* upgrade stylelint to v16 and switch to postcss-styled-syntax (#103)
+
+### Features
+
+* upgrade stylelint to v16 and switch to postcss-styled-syntax ([#103](https://github.com/nordcloud/eslint-config-pat/issues/103)) ([7af801b](https://github.com/nordcloud/eslint-config-pat/commit/7af801beaeed2cb50c30b6d696985ee8353bfb5c))
+
 ## [12.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v11.2.0...v12.0.0) (2026-08-12)
 
 ### Breaking Change: Stylelint v13 to v14 Migration Checklist
