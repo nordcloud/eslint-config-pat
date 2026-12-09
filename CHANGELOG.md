@@ -1,5 +1,15 @@
 # Changelog
 
+## [14.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v13.0.0...v14.0.0) (2026-12-09)
+
+### ⚠ BREAKING CHANGES
+
+* upgrade @graphql-eslint to v5 and require Node >=22.18 (#105)
+
+### Features
+
+* upgrade [@graphql-eslint](https://github.com/graphql-eslint) to v5 and require Node >=22.18 ([#105](https://github.com/nordcloud/eslint-config-pat/issues/105)) ([a71bc34](https://github.com/nordcloud/eslint-config-pat/commit/a71bc34ba7d642b5c4343bf43a7afe9d1e1cb4af))
+
 ## [13.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v12.0.0...v13.0.0) (2026-12-08)
 
 ### ⚠ BREAKING CHANGES
