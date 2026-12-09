@@ -4,21 +4,37 @@
 
 ### ⚠ BREAKING CHANGES
 
-* upgrade @graphql-eslint to v5 and require Node >=22.18 (#105)
+- upgrade @graphql-eslint to v5 and require Node >=22.18 (#105)
+
+### Breaking Change: @graphql-eslint v4 to v5 Migration Checklist
+
+This release upgrades `@graphql-eslint/eslint-plugin` from v4 to v5 and raises the minimum supported Node.js version.
+
+#### Who is affected
+
+- Projects running Node.js 18, or Node.js 22 below 22.18.
+- Projects that use `mixins/graphql/schema` or `mixins/graphql/operations`.
+
+#### Upgrade checklist
+
+- Use Node.js `^22.18.0 || ^24` (the `engines` field is now `^22.18.0 || ^24`).
+- Make sure `graphql` v16 or v17 is installed in your project. It is a peer dependency of `@graphql-eslint/eslint-plugin` v5.
+- Re-run ESLint on your `.graphql` files. Rule behavior may differ between `@graphql-eslint/eslint-plugin` v4 and v5.
+- If you also use `@graphql-eslint/eslint-plugin` directly in your project, check its v5 release notes for its own breaking changes.
 
 ### Features
 
-* upgrade [@graphql-eslint](https://github.com/graphql-eslint) to v5 and require Node >=22.18 ([#105](https://github.com/nordcloud/eslint-config-pat/issues/105)) ([a71bc34](https://github.com/nordcloud/eslint-config-pat/commit/a71bc34ba7d642b5c4343bf43a7afe9d1e1cb4af))
+- upgrade [@graphql-eslint](https://github.com/graphql-eslint) to v5 and require Node >=22.18 ([#105](https://github.com/nordcloud/eslint-config-pat/issues/105)) ([a71bc34](https://github.com/nordcloud/eslint-config-pat/commit/a71bc34ba7d642b5c4343bf43a7afe9d1e1cb4af))
 
 ## [13.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v12.0.0...v13.0.0) (2026-12-08)
 
 ### ⚠ BREAKING CHANGES
 
-* upgrade stylelint to v16 and switch to postcss-styled-syntax (#103)
+- upgrade stylelint to v16 and switch to postcss-styled-syntax (#103)
 
 ### Features
 
-* upgrade stylelint to v16 and switch to postcss-styled-syntax ([#103](https://github.com/nordcloud/eslint-config-pat/issues/103)) ([7af801b](https://github.com/nordcloud/eslint-config-pat/commit/7af801beaeed2cb50c30b6d696985ee8353bfb5c))
+- upgrade stylelint to v16 and switch to postcss-styled-syntax ([#103](https://github.com/nordcloud/eslint-config-pat/issues/103)) ([7af801b](https://github.com/nordcloud/eslint-config-pat/commit/7af801beaeed2cb50c30b6d696985ee8353bfb5c))
 
 ## [12.0.0](https://github.com/nordcloud/eslint-config-pat/compare/v11.2.0...v12.0.0) (2026-08-12)
 
